@@ -1,3 +1,5 @@
+library(mvtnorm)
+
 project_sim <- function(n, rdist, betas, rho=0){
   
   p <- length(betas)
