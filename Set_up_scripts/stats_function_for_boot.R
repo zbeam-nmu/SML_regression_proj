@@ -3,10 +3,11 @@
 ## Example: boot(data, ols_stat, 100)
 
 ### OLS
-ols_stat <- function(data, indices){
-    d <- data[indices,]
-    ols_fit <- lm(y~., data=d) 
-    return(coef(ols_fit))
+ols_stat <- function(e,i, i.pred, yhat, x, x0, yhat0) {
+  ys <- yhat + e[i]
+  xys <- data.frame(x,ys)
+  fits <- lm(ys ~ ., data=xys)
+  predict(fits, newdata=data.frame(x0)) - (yhat0 + e[i.pred])
 }
 
 ### Ridge

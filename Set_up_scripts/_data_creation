@@ -23,3 +23,17 @@ project_sim <- function(n, rdist, betas, rho=0){
   D <- cbind.data.frame(X,y)
   return(D)
 }
+
+## Data generation
+### Seed
+set.seed(20261203)
+# 500 observations, 11 betas, no 0 coefs, normal error distribution, rho=0
+#sim_one <- project_sim()
+# 
+#sim_two <- project_sim()
+#
+#sim_three <- project_sim()
+#
+#sim_four <- project_sim()
+#
+#sim_five <- project_sim()
